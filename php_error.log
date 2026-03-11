@@ -1,0 +1,5 @@
+[24-Dec-2025 09:59:10 Europe/Berlin] PHP Warning:  file_put_contents(../cart_debug_api.log): Failed to open stream: Resource temporarily unavailable in C:\xampp\htdocs\Dress\api\add_to_cart.php on line 15
+[24-Dec-2025 09:59:23 Europe/Berlin] PHP Warning:  file_put_contents(../cart_debug_api.log): Failed to open stream: Resource temporarily unavailable in C:\xampp\htdocs\Dress\api\add_to_cart.php on line 15
+[24-Dec-2025 10:00:09 Europe/Berlin] PHP Warning:  file_put_contents(../cart_debug_api.log): Failed to open stream: Resource temporarily unavailable in C:\xampp\htdocs\Dress\api\add_to_cart.php on line 15
+[24-Dec-2025 11:32:34 Europe/Berlin] PHP Warning:  file_put_contents(../cart_debug_api.log): Failed to open stream: Resource temporarily unavailable in C:\xampp\htdocs\Dress\api\add_to_cart.php on line 15
+[24-Dec-2025 11:47:16 Europe/Berlin] PHP Warning:  file_put_contents(../cart_debug_api.log): Failed to open stream: Resource temporarily unavailable in C:\xampp\htdocs\Dress\api\add_to_cart.php on line 15

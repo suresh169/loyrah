@@ -1,0 +1,181 @@
+2025-12-27 11:00:31 Request: Array
+(
+    [message] => 
+)
+ Files: Array
+(
+    [attachment] => Array
+        (
+            [name] => sidick.jpg
+            [full_path] => sidick.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpA5D0.tmp
+            [error] => 0
+            [size] => 1767
+        )
+
+)
+
+2025-12-27 11:00:31 Error: Message cannot be empty
+2025-12-27 11:00:39 Request: Array
+(
+    [message] => 
+)
+ Files: Array
+(
+    [attachment] => Array
+        (
+            [name] => sidick.jpg
+            [full_path] => sidick.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpC4B4.tmp
+            [error] => 0
+            [size] => 1767
+        )
+
+)
+
+2025-12-27 11:00:39 Error: Message cannot be empty
+2025-12-27 11:01:48 Request: Array
+(
+    [message] => 
+)
+ Files: Array
+(
+    [attachment] => Array
+        (
+            [name] => sidick.jpg
+            [full_path] => sidick.jpg
+            [type] => image/jpeg
+            [tmp_name] => C:\xampp\tmp\phpD1B0.tmp
+            [error] => 0
+            [size] => 1767
+        )
+
+)
+
+2025-12-27 11:03:29 Request: Array
+(
+    [message] => 
+)
+ Files: Array
+(
+    [attachment] => Array
+        (
+            [name] => Gemini_Generated_Image_ef73yxef73yxef73.png
+            [full_path] => Gemini_Generated_Image_ef73yxef73yxef73.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\php5B6E.tmp
+            [error] => 0
+            [size] => 1548996
+        )
+
+)
+
+2025-12-27 12:08:06 Request: Array
+(
+    [user_id] => 3
+    [message] => Stock um Kedayathu Onnum Kedayathu Poda!!!
+)
+ Files: Array
+(
+)
+
+2025-12-29 05:37:22 Request: Array
+(
+    [message] => hii
+)
+ Files: Array
+(
+)
+
+2025-12-29 05:37:47 Request: Array
+(
+    [user_id] => 4
+    [message] => whats your requirement
+)
+ Files: Array
+(
+)
+
+2025-12-29 05:38:00 Request: Array
+(
+    [message] => Nthg
+)
+ Files: Array
+(
+)
+
+2025-12-29 05:38:13 Request: Array
+(
+    [user_id] => 4
+    [message] => Nandrii
+)
+ Files: Array
+(
+)
+
+2026-01-06 05:25:28 Request: Array
+(
+)
+ Files: Array
+(
+)
+
+2026-01-06 05:25:28 Error: Message or attachment required
+2026-01-06 05:27:51 Request: Array
+(
+)
+ Files: Array
+(
+)
+
+2026-01-06 05:27:58 Request: Array
+(
+)
+ Files: Array
+(
+)
+
+2026-01-06 05:29:29 Request: Array
+(
+    [message] => hi
+)
+ Files: Array
+(
+)
+
+2026-01-06 05:29:46 Request: Array
+(
+    [user_id] => 5
+    [message] => Requirement?
+)
+ Files: Array
+(
+)
+
+2026-01-17 07:24:52 Request: Array
+(
+    [message] => hello
+)
+ Files: Array
+(
+)
+
+2026-01-17 07:25:17 Request: Array
+(
+    [user_id] => 7
+    [message] => hello
+)
+ Files: Array
+(
+)
+
+2026-01-22 05:09:47 Request: Array
+(
+    [message] => hi
+)
+ Files: Array
+(
+)
+
